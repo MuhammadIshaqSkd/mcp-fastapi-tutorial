@@ -24,9 +24,9 @@ A hands-on implementation of a **Model Context Protocol (MCP)** server built wit
 
 ## Tech Stack
 
-- Python 3.13+
-- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) (v1.9)
-- FastAPI / Starlette
+- Python 3.10+
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) (v1.x)
+- Starlette (the web layer FastAPI is built on)
 - Uvicorn (ASGI server)
 - SSE (Server-Sent Events) transport
 
